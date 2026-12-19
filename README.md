@@ -1,7 +1,14 @@
-# ml-practice
+# Machine Learning Lab
 
-Personal ML practice playground, loosely based on
-[Cookiecutter Data Science](https://cookiecutter-data-science.drivendata.org/).
+> A structured workspace for machine learning experiments, notebooks, reusable pipelines, and study notes.
+
+![Python 3.13+](https://img.shields.io/badge/python-3.13%2B-3776AB?logo=python&logoColor=white)
+![uv](https://img.shields.io/badge/managed%20with-uv-DE5FE9?logo=uv&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white)
+![Ruff](https://img.shields.io/badge/lint-ruff-D7FF64?logo=ruff&logoColor=black)
+![License: MIT](https://img.shields.io/badge/license-MIT-green)
+
+Built on a reproducible `uv` + `src/` layout loosely adapted from [Cookiecutter Data Science](https://cookiecutter-data-science.drivendata.org/), pairing exploratory Jupyter notebooks with config-driven training scripts and tests.
 
 ## Setup
 
