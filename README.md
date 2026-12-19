@@ -1,1 +1,43 @@
 # ml-practice
+
+Personal ML practice playground, loosely based on
+[Cookiecutter Data Science](https://cookiecutter-data-science.drivendata.org/).
+
+## Setup
+
+```bash
+uv sync                 # create .venv and install everything
+uv run train            # train with configs/default.yaml
+uv run pytest           # run tests
+uv run ruff check .     # lint
+uv run jupyter lab      # notebooks (ml_practice is importable)
+```
+
+## Layout
+
+```
+data/
+  raw/            # original data, never edit (gitignored)
+  interim/        # intermediate, half-processed (gitignored)
+  processed/      # ready to train (gitignored)
+notebooks/        # numbered: 01-eda.ipynb, 02-baseline.ipynb, ...
+configs/          # YAML configs for hyperparameters / paths
+src/ml_practice/
+  data.py         # loading & cleaning
+  features.py     # feature engineering / preprocessing pipeline
+  model.py        # model registry
+  train.py        # training entry point (`uv run train`)
+  evaluate.py     # metrics
+  utils.py        # paths, config loading, seeding
+tests/            # tests for data functions, output shapes, ...
+models/           # trained models (gitignored)
+reports/figures/  # saved plots (gitignored)
+notes/            # study notes (markdown)
+```
+
+## Workflow
+
+1. Explore in a new notebook (`notebooks/NN-topic.ipynb`).
+2. Move reusable code into `src/ml_practice/`.
+3. Add a config in `configs/` and run `uv run train --config configs/<exp>.yaml`.
+4. Add deps with `uv add <pkg>` (or `uv add --dev <pkg>` for tooling).

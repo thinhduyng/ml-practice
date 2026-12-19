@@ -1,0 +1,18 @@
+# Default experiment config. Copy and tweak for new experiments:
+#   uv run train --config configs/my-exp.yaml
+seed: 42
+
+data:
+  dataset: iris        # built-in sklearn toy dataset: iris | wine | breast_cancer
+  test_size: 0.2
+
+features:
+  scale: true
+
+model:
+  name: logistic_regression   # logistic_regression | random_forest
+  params:
+    max_iter: 1000
+
+output:
+  model_path: models/default.joblib
